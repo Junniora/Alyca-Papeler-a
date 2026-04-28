@@ -1,0 +1,132 @@
+/* ─── AlyCa Design Tokens ────────────────────────────────────────── */
+
+:root {
+  /* ── Primary Palette ────────────────────────── */
+  --primary-h: 230;
+  --primary-s: 80%;
+  --primary: hsl(var(--primary-h), var(--primary-s), 60%);
+  --primary-light: hsl(var(--primary-h), var(--primary-s), 70%);
+  --primary-dark: hsl(var(--primary-h), var(--primary-s), 45%);
+  --primary-subtle: hsl(var(--primary-h), var(--primary-s), 95%);
+
+  /* ── Accent ─────────────────────────────────── */
+  --accent-h: 280;
+  --accent: hsl(var(--accent-h), 70%, 60%);
+  --accent-light: hsl(var(--accent-h), 70%, 72%);
+
+  /* ── Semantic Colors ────────────────────────── */
+  --success: hsl(150, 70%, 42%);
+  --success-light: hsl(150, 70%, 92%);
+  --warning: hsl(35, 95%, 55%);
+  --warning-light: hsl(35, 95%, 92%);
+  --danger: hsl(0, 75%, 55%);
+  --danger-light: hsl(0, 75%, 92%);
+
+  /* ── Typography ─────────────────────────────── */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-xs: 0.7rem;
+  --font-sm: 0.8rem;
+  --font-base: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.15rem;
+  --font-xl: 1.4rem;
+  --font-2xl: 1.75rem;
+  --font-3xl: 2.25rem;
+
+  /* ── Spacing ────────────────────────────────── */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+
+  /* ── Radius ─────────────────────────────────── */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ────────────────────────────────── */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.16);
+  --shadow-glow: 0 0 24px hsla(var(--primary-h), var(--primary-s), 60%, 0.3);
+
+  /* ── Sidebar ────────────────────────────────── */
+  --sidebar-width: 72px;
+  --sidebar-expanded: 220px;
+
+  /* ── Transitions ────────────────────────────── */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ─── Light Theme (default) ─────────────────────────────────────── */
+
+:root,
+[data-theme='light'] {
+  --bg-base: hsl(230, 25%, 97%);
+  --bg-surface: hsl(0, 0%, 100%);
+  --bg-elevated: hsl(0, 0%, 100%);
+  --bg-sidebar: hsla(230, 30%, 96%, 0.85);
+  --bg-input: hsl(230, 25%, 95%);
+  --bg-hover: hsl(230, 25%, 93%);
+
+  --text-primary: hsl(230, 25%, 12%);
+  --text-secondary: hsl(230, 10%, 42%);
+  --text-tertiary: hsl(230, 10%, 58%);
+  --text-inverse: hsl(0, 0%, 100%);
+
+  --border-color: hsl(230, 20%, 90%);
+  --border-subtle: hsl(230, 20%, 93%);
+
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-shadow: rgba(0, 0, 0, 0.04);
+
+  --overlay: rgba(0, 0, 0, 0.3);
+  color-scheme: light;
+}
+
+/* ─── Dark Theme ────────────────────────────────────────────────── */
+
+[data-theme='dark'] {
+  --bg-base: hsl(230, 25%, 7%);
+  --bg-surface: hsl(230, 22%, 11%);
+  --bg-elevated: hsl(230, 20%, 14%);
+  --bg-sidebar: hsla(230, 25%, 10%, 0.9);
+  --bg-input: hsl(230, 20%, 14%);
+  --bg-hover: hsl(230, 20%, 17%);
+
+  --text-primary: hsl(230, 15%, 93%);
+  --text-secondary: hsl(230, 10%, 62%);
+  --text-tertiary: hsl(230, 10%, 45%);
+  --text-inverse: hsl(230, 25%, 7%);
+
+  --border-color: hsl(230, 15%, 18%);
+  --border-subtle: hsl(230, 15%, 14%);
+
+  --glass-bg: rgba(15, 18, 35, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: rgba(0, 0, 0, 0.2);
+
+  --overlay: rgba(0, 0, 0, 0.55);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.4);
+
+  --primary-subtle: hsl(var(--primary-h), 40%, 15%);
+  --success-light: hsl(150, 30%, 15%);
+  --warning-light: hsl(35, 30%, 15%);
+  --danger-light: hsl(0, 30%, 15%);
+
+  color-scheme: dark;
+}
